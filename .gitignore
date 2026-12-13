@@ -1,0 +1,20 @@
+# Quartus build products (large, regenerated on compile)
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+*.qws
+*.bak
+*.rpt
+*.summary
+*.smsg
+*.done
+*.jdi
+*.sld
+*.pin
+*.sof
+*.pof
+# Python
+__pycache__/
+*.pyc

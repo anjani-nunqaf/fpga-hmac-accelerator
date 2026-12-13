@@ -1,0 +1,25 @@
+{
+  "system": {
+    "timestamp": "2026-12-01T11:16:15",
+    "python": "3.13.5",
+    "kernel": "6.18.60+rpt-rpi-2712",
+    "cpu_governor": "performance",
+    "cpu_freq_khz": "2400000",
+    "cpu_affinity": [
+      3
+    ],
+    "load_avg": [
+      0.0,
+      0.00341796875,
+      0.0
+    ],
+    "boot_config_i2c_spi": "dtparam=i2c_arm=on\ndtparam=i2c_arm_baudrate=100000\ndtparam=spi=on\ndtoverlay=nospi10",
+    "i2c_adapter_path": "/sys/devices/platform/axi/1000120000.pcie/1f00074000.i2c/i2c-1",
+    "host_model": "Raspberry Pi 5 Model B Rev 1.1",
+    "i2c_clock_hz": 100000
+  },
+  "result": {
+    "r1_matches_n1": true,
+    "replayed_r1_accepted_for_n2": false
+  }
+}

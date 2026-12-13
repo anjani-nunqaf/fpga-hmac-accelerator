@@ -1,0 +1,100 @@
+{
+  "args": {
+    "iface": "i2c",
+    "variant": "sha256",
+    "n": 100,
+    "warmup": 10,
+    "load_key": false,
+    "replay": false,
+    "i2c_bus": 1,
+    "i2c_addr": 80,
+    "spi_speed": 2000000,
+    "outdir": "results"
+  },
+  "system": {
+    "timestamp": "2026-12-01T11:13:04",
+    "python": "3.13.5",
+    "kernel": "6.18.60+rpt-rpi-2712",
+    "cpu_governor": "performance",
+    "cpu_freq_khz": "2400000",
+    "cpu_affinity": [
+      3
+    ],
+    "load_avg": [
+      0.0,
+      0.02197265625,
+      0.0
+    ],
+    "boot_config_i2c_spi": "dtparam=i2c_arm=on\ndtparam=i2c_arm_baudrate=100000\ndtparam=spi=on\ndtoverlay=nospi10",
+    "i2c_adapter_path": "/sys/devices/platform/axi/1000120000.pcie/1f00074000.i2c/i2c-1",
+    "host_model": "Raspberry Pi 5 Model B Rev 1.1",
+    "i2c_clock_hz": 100000
+  },
+  "summary": {
+    "total_us": {
+      "n": 100,
+      "mean": 18709.011950000444,
+      "sd": 1.9484960863929435,
+      "min": 18705.015000023195,
+      "max": 18715.386000053513,
+      "median": 18708.654499988595
+    },
+    "challenge_us": {
+      "n": 100,
+      "mean": 10918.06123999902,
+      "sd": 1.4543471520136484,
+      "min": 10915.530000033868,
+      "max": 10922.69700001225,
+      "median": 10917.743499987864
+    },
+    "start_us": {
+      "n": 100,
+      "mean": 682.0709300023964,
+      "sd": 0.3132045248641235,
+      "min": 681.612999983372,
+      "max": 682.9469999729554,
+      "median": 681.946000042899
+    },
+    "poll_us": {
+      "n": 100,
+      "mean": 790.3259499960313,
+      "sd": 0.710523896936748,
+      "min": 789.7609999645283,
+      "max": 794.8360000114008,
+      "median": 790.1135000167869
+    },
+    "response_us": {
+      "n": 100,
+      "mean": 6318.5538300029975,
+      "sd": 0.8169589123847266,
+      "min": 6317.072999991069,
+      "max": 6321.962000015446,
+      "median": 6318.5825000005025
+    },
+    "core_us": {
+      "n": 100,
+      "mean": 6.64,
+      "sd": 0.0,
+      "min": 6.64,
+      "max": 6.64,
+      "median": 6.64
+    },
+    "polls": {
+      "n": 100,
+      "mean": 1,
+      "sd": 0.0,
+      "min": 1,
+      "max": 1,
+      "median": 1.0
+    },
+    "bus_transactions": {
+      "n": 100,
+      "mean": 26,
+      "sd": 0.0,
+      "min": 26,
+      "max": 26,
+      "median": 26.0
+    },
+    "verification_failures": 0
+  }
+}
